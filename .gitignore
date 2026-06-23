@@ -1,0 +1,11 @@
+# Excel ブック（ローカルの作業ファイル・テストデータを含むため除外）
+*.xlsm
+*.xlsx
+*.xls
+~$*
+
+# OS / エディタ一時ファイル
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.tmp
